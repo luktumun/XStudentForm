@@ -68,7 +68,7 @@ export default function App() {
 
   return (
     <main className="form-card">
-      <h1>Student Form</h1>
+      <h1>Student Registration Form</h1>
       <form onSubmit={handleSubmit} noValidate>
         {fields.map(({ name, label, type }) => (
           <div className="form-field" key={name}>
@@ -89,7 +89,7 @@ export default function App() {
             )}
           </div>
         ))}
-        <button type="submit">Submit</button>
+        <button type="submit">Register</button>
       </form>
     </main>
   );
